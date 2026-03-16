@@ -1,0 +1,35 @@
+What is the total number of address records?						
+How many unique countries are represented in the addresses dataset?			
+Which datasets or sources contribute the most address records, and what are their counts?	
+What percentage of address records include postcode/ZIP values?		
+How many address rows have both a street name and a building/house number populated?	
+What is the distribution (counts) of `address_level_1` (state/province) values?	
+Are there any versions or releases with unusually high `geometry_count` or `bbox_count` compared to others?						
+Which countries have the most address records with postal_city populated?
+What are the mean and standard deviation of `average_geometry_area_km2` and `average_geometry_length_km` across the dataset?
+Are there sources where `address_level_2` or `address_level_3` are missing for more than 50% of rows?						
+How many unique identifier values (`id_count`) appear duplicated across different sources or versions?						
+Are there spatial outliers (e.g., addresses with `total_geometry_area_km2` or `average_geometry_area_km2` far above the 99th percentile)?			
+Which sources or versions show the highest counts of `change_type` marked as 'removed' or ‘data_changed’? 
+Provide an example metrics row/group (or small sample) for addresses that have all address levels, unit, postcode, and geometry details 				
+What is the count of address records per `change_type` (unchanged/added/removed/data_changed) for the latest release?			
+Which source has the highest `geometry_count` summed across all address classes?
+What fraction of address rows have `names_count` > 0?				
+Which countries/datasets show an increase in postal_city_count between consecutive releases?
+How many address records have conflicting id counts across multiple sources?	
+Top 5 `address_level_2` regions by total id count`?
+Distribution of `bbox_count` — how many rows have bbox_count > 1?		
+For rows with `average_geometry_length_km` > 0.01, what are the common `change_type` values?						
+Which land cover dataset/subtypes have the largest total geometry area in the latest release? 	
+What are the top 5 `type` values by `id_count` in `theme=base`?			
+Track total geometry area over releases for the base theme and type water 
+Which `change_type` is most common for land use features?			
+For features with large bbox_count, which classes correspond to them (top 10), and what are plausible explanations (hypotheses)?
+What is the distribution of average_geometry_length_km for linear features (e.g., rivers in base/water and roads in transportation/segment), using subtype/class filters where available?
+Which sources contribute most to base theme area totals?				
+Identify any land categories added in the most recent release and their `id_count` totals.	
+Which building `class` has the highest geometry count?		
+How many building subtypes have non-zero `height_count` values?		
+Top 10 building `subtype,class` pairs by `id_count`?	
+What fraction of building rows include `has_parts_count` > 0 (indicating building parts)?
+For `industrial` buildings, how many were `data_changed` vs `unchanged`?
